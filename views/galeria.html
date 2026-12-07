@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de videojuegos de GameWord: filtra por género y amplía las portadas.">
+    <title>GameWord | Galería</title>
+    <link rel="icon" href="../imagenes/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="contenedor nav__contenido">
+            <a class="nav__marca" href="../index.html">
+                <img class="nav__logo" src="../imagenes/logo.png" alt="Logotipo de GameWord" width="64" height="64">
+                <span>GameWord</span>
+            </a>
+            <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="nav__lista" id="menu">
+                    <li><a class="nav__enlace" href="../index.html">Inicio</a></li>
+                    <li><a class="nav__enlace nav__enlace--activo" href="galeria.html" aria-current="page">Galería</a></li>
+                    <li><a class="nav__enlace" href="presupuesto.html">Presupuesto</a></li>
+                    <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera">
+            <div class="contenedor">
+                <h1 class="cabecera__titulo">Nuestra <span>galería</span></h1>
+                <p class="cabecera__texto">Filtra por género y haz clic en cualquier portada para verla en grande. También puedes moverte con las flechas del teclado.</p>
+            </div>
+        </section>
+
+        <section class="seccion" aria-label="Galería de videojuegos">
+            <div class="contenedor">
+                <!-- js/galeria.js compara data-filtro de cada botón con data-categoria de cada juego -->
+                <div class="filtros" role="group" aria-label="Filtrar por género">
+                    <button class="filtro filtro--activo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+                    <button class="filtro" type="button" data-filtro="accion" aria-pressed="false">Acción</button>
+                    <button class="filtro" type="button" data-filtro="deportes" aria-pressed="false">Deportes</button>
+                    <button class="filtro" type="button" data-filtro="lucha" aria-pressed="false">Lucha</button>
+                    <button class="filtro" type="button" data-filtro="plataformas" aria-pressed="false">Plataformas</button>
+                    <button class="filtro" type="button" data-filtro="simulacion" aria-pressed="false">Simulación</button>
+                </div>
+
+                <ul class="galeria">
+                    <li class="galeria__item" data-categoria="accion">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/cod.jpg" alt="Call of Duty: Black Ops 6" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Call of Duty: Black Ops 6</span><span class="galeria__precio">75,99 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="deportes">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/fc.jpg" alt="EA Sports FC 25" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">EA Sports FC 25</span><span class="galeria__precio">70,99 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="accion">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/gta.jpg" alt="Grand Theft Auto V" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Grand Theft Auto V</span><span class="galeria__precio">39,99 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="plataformas">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/crash.jpg" alt="Crash Bandicoot 4: It's About Time" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Crash Bandicoot 4: It's About Time</span><span class="galeria__precio">23,99 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="simulacion">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/farming.jpg" alt="Farming Simulator 25" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Farming Simulator 25</span><span class="galeria__precio">55,75 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="lucha">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/dragonb.jpg" alt="Dragon Ball: Sparking! Zero" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Dragon Ball: Sparking! Zero</span><span class="galeria__precio">69,99 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="accion">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/stalker2.jpg" alt="S.T.A.L.K.E.R. 2" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">S.T.A.L.K.E.R. 2</span><span class="galeria__precio">45,55 €</span></span>
+                        </button>
+                    </li>
+                    <li class="galeria__item" data-categoria="accion">
+                        <button class="galeria__boton" type="button">
+                            <img class="galeria__img" src="../imagenes/warhammer.jpg" alt="Warhammer 40,000: Space Marine 2" width="720" height="900" loading="lazy">
+                            <span class="galeria__info"><span class="galeria__nombre">Warhammer 40,000: Space Marine 2</span><span class="galeria__precio">59,99 €</span></span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Visor para ampliar las portadas (lo abre js/galeria.js) -->
+        <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true">
+            <button class="visor__control visor__cerrar" type="button" aria-label="Cerrar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            <button class="visor__control visor__anterior" type="button" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <figure class="visor__figura">
+                <img class="visor__img" src="../imagenes/cod.jpg" alt="">
+                <figcaption class="visor__texto"><strong class="visor__nombre">Juego</strong> <span class="visor__precio"></span> · <span class="visor__contador"></span></figcaption>
+            </figure>
+            <button class="visor__control visor__siguiente" type="button" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <img class="footer__logo" src="../imagenes/logo.png" alt="Logotipo de GameWord" width="70" height="70">
+            <ul class="footer__redes">
+                <li><a class="footer__red" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://web.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+            </ul>
+            <address class="footer__direccion">C/ Miguel Hernández 13, 45223 Seseña (Toledo) · Tel. +34 611 863 002</address>
+            <p class="footer__legal">&copy; <span class="anio-actual">2025</span> GameWord S.A.S. Todos los derechos reservados · <a href="aviso-legal.html">Aviso legal</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/galeria.js"></script>
+</body>
+
+</html>

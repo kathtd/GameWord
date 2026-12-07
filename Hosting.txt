@@ -1,0 +1,5 @@
+Dirección del hosting (GitHub Pages):
+https://kathtd.github.io/GameWord/
+
+Dirección del repositorio (GitHub):
+https://github.com/kathtd/GameWord

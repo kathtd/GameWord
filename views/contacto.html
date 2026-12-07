@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con GameWord y calcula la ruta hasta nuestra tienda en Seseña, Toledo.">
+    <title>GameWord | Contacto</title>
+    <link rel="icon" href="../imagenes/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- Leaflet (mapa) y Leaflet Routing Machine (rutas) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css">
+    <link rel="stylesheet" href="../css/normalize.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="contenedor nav__contenido">
+            <a class="nav__marca" href="../index.html">
+                <img class="nav__logo" src="../imagenes/logo.png" alt="Logotipo de GameWord" width="64" height="64">
+                <span>GameWord</span>
+            </a>
+            <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="nav__lista" id="menu">
+                    <li><a class="nav__enlace" href="../index.html">Inicio</a></li>
+                    <li><a class="nav__enlace" href="galeria.html">Galería</a></li>
+                    <li><a class="nav__enlace" href="presupuesto.html">Presupuesto</a></li>
+                    <li><a class="nav__enlace nav__enlace--activo" href="contacto.html" aria-current="page">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera">
+            <div class="contenedor">
+                <h1 class="cabecera__titulo">Ven a <span>visitarnos</span></h1>
+                <p class="cabecera__texto">Estamos en el centro de Seseña. Calcula la ruta desde tu ubicación hasta nuestra tienda.</p>
+            </div>
+        </section>
+
+        <section class="seccion" aria-label="Datos de contacto y mapa">
+            <div class="contenedor contacto">
+                <aside class="contacto__datos">
+                    <img class="contacto__img" src="../imagenes/tienda.jpg" alt="Exterior de la tienda GameWord" width="566" height="900" loading="lazy">
+                    <h2 class="ruta__titulo">GameWord S.A.S.</h2>
+                    <ul class="contacto__lista">
+                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>C/ Miguel Hernández 13<br>45223 Seseña (Toledo), España</span></li>
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+34611863002">+34 611 863 002</a></li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:info@gameword.es">info@gameword.es</a></li>
+                        <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Lunes a sábado<br>10:00 - 14:00 y 17:00 - 21:00</span></li>
+                        <li><i class="fa-brands fa-instagram" aria-hidden="true"></i><a href="https://www.instagram.com/" target="_blank" rel="noopener">@gameword</a></li>
+                        <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://web.whatsapp.com/" target="_blank" rel="noopener">WhatsApp</a></li>
+                    </ul>
+                </aside>
+
+                <div>
+                    <div class="ruta">
+                        <h2 class="ruta__titulo"><i class="fa-solid fa-route" aria-hidden="true"></i> ¿Cómo llegar?</h2>
+                        <form class="ruta__form" id="form-ruta">
+                            <label class="visually-hidden" for="origen">Tu dirección</label>
+                            <input class="campo__entrada" type="text" id="origen" name="origen" placeholder="Escribe tu dirección, p. ej.: Puerta del Sol, Madrid">
+                            <button class="boton" type="submit">Calcular ruta</button>
+                            <button class="boton boton--borde" type="button" id="mi-ubicacion"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> Mi ubicación</button>
+                        </form>
+                        <p class="ruta__estado" id="estado-ruta" aria-live="polite">También puedes hacer clic en el mapa para marcar tu punto de salida.</p>
+                    </div>
+                    <div class="mapa" id="mapa" role="region" aria-label="Mapa con la ubicación de GameWord"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <img class="footer__logo" src="../imagenes/logo.png" alt="Logotipo de GameWord" width="70" height="70">
+            <ul class="footer__redes">
+                <li><a class="footer__red" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://web.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+            </ul>
+            <address class="footer__direccion">C/ Miguel Hernández 13, 45223 Seseña (Toledo) · Tel. +34 611 863 002</address>
+            <p class="footer__legal">&copy; <span class="anio-actual">2025</span> GameWord S.A.S. Todos los derechos reservados · <a href="aviso-legal.html">Aviso legal</a></p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/contacto.js"></script>
+</body>
+
+</html>

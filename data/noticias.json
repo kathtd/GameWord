@@ -1,0 +1,52 @@
+{
+    "noticias": [
+        {
+            "id": 1,
+            "titulo": "Torneo de EA Sports FC 25 en nuestra tienda",
+            "fecha": "2025-03-15",
+            "categoria": "Eventos",
+            "imagen": "imagenes/fc.jpg",
+            "resumen": "El sábado 15 celebramos nuestro primer torneo 1 contra 1. Inscripción gratuita y premios en tarjetas regalo para los tres primeros puestos."
+        },
+        {
+            "id": 2,
+            "titulo": "Ya disponible S.T.A.L.K.E.R. 2 con steelbook exclusivo",
+            "fecha": "2025-03-08",
+            "categoria": "Lanzamientos",
+            "imagen": "imagenes/stalker2.jpg",
+            "resumen": "Reserva tu copia en tienda y llévate una caja metálica de edición limitada mientras queden unidades."
+        },
+        {
+            "id": 3,
+            "titulo": "Semana retro: Crash Bandicoot al 30 %",
+            "fecha": "2025-02-28",
+            "categoria": "Ofertas",
+            "imagen": "imagenes/crash.jpg",
+            "resumen": "Durante siete días rebajamos los clásicos de plataformas. Una ocasión perfecta para completar tu colección."
+        },
+        {
+            "id": 4,
+            "titulo": "Noche de lucha con Dragon Ball: Sparking! Zero",
+            "fecha": "2025-02-20",
+            "categoria": "Eventos",
+            "imagen": "imagenes/dragonb.jpg",
+            "resumen": "Ven a probar el juego en nuestras pantallas gigantes. Habrá exhibición de combates y sorteo de merchandising."
+        },
+        {
+            "id": 5,
+            "titulo": "Nuevo servicio de entrega programada",
+            "fecha": "2025-02-10",
+            "categoria": "Tienda",
+            "imagen": "imagenes/tienda.jpg",
+            "resumen": "Elige cuántos días quieres esperar tu pedido y obtén hasta un 15 % de descuento. ¡Prueba nuestra calculadora de presupuesto!"
+        },
+        {
+            "id": 6,
+            "titulo": "Warhammer 40,000: Space Marine 2 vuelve a stock",
+            "fecha": "2025-01-30",
+            "categoria": "Lanzamientos",
+            "imagen": "imagenes/warhammer.jpg",
+            "resumen": "Tras agotarse en su lanzamiento, recibimos nuevas unidades para PlayStation 5, Xbox Series X|S y PC."
+        }
+    ]
+}

@@ -1,47 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="description" content="GameWord: tu tienda de videojuegos en Seseña, Toledo. Novedades, noticias y los mejores precios.">
+    <title>GameWord | Inicio</title>
+    <link rel="icon" href="imagenes/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="../Imagenes/GAMEWORD.png" type="image/x-icon" sizes="17x17">
 </head>
+
 <body>
-    <header>
-        <nav class="nav">
-            <a href="index.html">
-                <img class="nav__logo" src="../imagenes/GAMEWORD.png" alt="Logo game" title="Game">
+    <header class="nav">
+        <div class="contenedor nav__contenido">
+            <a class="nav__marca" href="index.html">
+                <img class="nav__logo" src="imagenes/logo.png" alt="Logotipo de GameWord" width="64" height="64">
+                <span>GameWord</span>
             </a>
-            <ul class="nav__list">
-                <li class="nav__list-item">
-                    <a class="activo fa-solid fa-house Inicio" href="index.html"></a>
-                </li>
-                <li class="nav__list-item">
-                    <a class="Productos" href="views/Productos.html">Productos</a>
-                </li>
-                <li class="nav__list-item">
-                    <a class="Presupuestos" href="views/Presupuesto.html">Presupuesto</a>
-                </li>
-                <li class="nav__list-item">
-                    <a class="Contacto" href="views/Contacto.html">Contacto</a>
-                </li>
-            </ul>
-        </nav>
+            <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="nav__lista" id="menu">
+                    <li><a class="nav__enlace nav__enlace--activo" href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a class="nav__enlace" href="views/galeria.html">Galería</a></li>
+                    <li><a class="nav__enlace" href="views/presupuesto.html">Presupuesto</a></li>
+                    <li><a class="nav__enlace" href="views/contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <main class="container">
-       <img class="container__background" src="../imagenes/Juegoo.png" alt="imagen jugador transparente">
+
+    <main>
+        <section class="hero" aria-labelledby="hero-titulo">
+            <div class="contenedor">
+                <div class="hero__texto">
+                    <p class="hero__etiqueta"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Tienda gamer en Seseña</p>
+                    <h1 class="hero__titulo" id="hero-titulo">Tu próximo nivel empieza en <span>GameWord</span></h1>
+                    <p class="hero__descripcion">Los lanzamientos más esperados, ediciones especiales y accesorios al mejor precio. Calcula tu presupuesto en segundos y recíbelo en casa.</p>
+                    <div class="hero__botones">
+                        <a class="boton" href="views/galeria.html">Ver catálogo</a>
+                        <a class="boton boton--borde" href="views/presupuesto.html">Pedir presupuesto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" aria-labelledby="destacados-titulo">
+            <div class="contenedor">
+                <h2 class="seccion__titulo" id="destacados-titulo">Juegos <span>destacados</span></h2>
+                <p class="seccion__subtitulo">Los títulos más vendidos de la semana en nuestra tienda.</p>
+                <div class="destacados">
+                    <article class="tarjeta">
+                        <img class="tarjeta__img" src="imagenes/cod.jpg" alt="Portada de Call of Duty: Black Ops 6" width="720" height="900" loading="lazy">
+                        <div class="tarjeta__cuerpo">
+                            <h3 class="tarjeta__titulo">Call of Duty: Black Ops 6</h3>
+                            <p class="tarjeta__precio">75,99 €</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img class="tarjeta__img" src="imagenes/fc.jpg" alt="Portada de EA Sports FC 25" width="720" height="900" loading="lazy">
+                        <div class="tarjeta__cuerpo">
+                            <h3 class="tarjeta__titulo">EA Sports FC 25</h3>
+                            <p class="tarjeta__precio">70,99 €</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img class="tarjeta__img" src="imagenes/dragonb.jpg" alt="Portada de Dragon Ball: Sparking! Zero" width="720" height="900" loading="lazy">
+                        <div class="tarjeta__cuerpo">
+                            <h3 class="tarjeta__titulo">Dragon Ball: Sparking! Zero</h3>
+                            <p class="tarjeta__precio">69,99 €</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img class="tarjeta__img" src="imagenes/stalker2.jpg" alt="Portada de S.T.A.L.K.E.R. 2" width="720" height="900" loading="lazy">
+                        <div class="tarjeta__cuerpo">
+                            <h3 class="tarjeta__titulo">S.T.A.L.K.E.R. 2</h3>
+                            <p class="tarjeta__precio">45,55 €</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="centrado"><a class="boton boton--borde" href="views/galeria.html">Ver todos los juegos</a></p>
+            </div>
+        </section>
+
+        <section class="seccion seccion--alt" id="noticias" aria-labelledby="noticias-titulo">
+            <div class="contenedor">
+                <h2 class="seccion__titulo" id="noticias-titulo">Últimas <span>noticias</span></h2>
+                <p class="seccion__subtitulo">Eventos, lanzamientos y novedades de la tienda.</p>
+                <!-- js/noticias.js rellena este bloque con data/noticias.json -->
+                <div class="noticias" id="lista-noticias" aria-live="polite">
+                    <p class="noticias__estado">Cargando noticias...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" aria-labelledby="ventajas-titulo">
+            <div class="contenedor">
+                <h2 class="seccion__titulo" id="ventajas-titulo">¿Por qué <span>GameWord</span>?</h2>
+                <p class="seccion__subtitulo">Más de 10 años acompañando a jugadores y jugadoras de toda la comarca.</p>
+                <div class="ventajas">
+                    <article class="ventaja">
+                        <i class="ventaja__icono fa-solid fa-truck-fast" aria-hidden="true"></i>
+                        <h3 class="ventaja__titulo">Envío rápido</h3>
+                        <p class="ventaja__texto">Recibe tu juego en 24/48 h en toda la península.</p>
+                    </article>
+                    <article class="ventaja">
+                        <i class="ventaja__icono fa-solid fa-tags" aria-hidden="true"></i>
+                        <h3 class="ventaja__titulo">Mejor precio</h3>
+                        <p class="ventaja__texto">Descuentos si eliges un plazo de entrega más largo.</p>
+                    </article>
+                    <article class="ventaja">
+                        <i class="ventaja__icono fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        <h3 class="ventaja__titulo">Compra segura</h3>
+                        <p class="ventaja__texto">Garantía oficial y devoluciones en 14 días.</p>
+                    </article>
+                    <article class="ventaja">
+                        <i class="ventaja__icono fa-solid fa-headset" aria-hidden="true"></i>
+                        <h3 class="ventaja__titulo">Atención gamer</h3>
+                        <p class="ventaja__texto">Te asesoramos por teléfono, WhatsApp o en tienda.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion cta" aria-labelledby="cta-titulo">
+            <div class="contenedor">
+                <h2 class="seccion__titulo" id="cta-titulo">¿Listo para jugar?</h2>
+                <p class="seccion__subtitulo">Configura tu pedido con extras y descubre el precio final al instante.</p>
+                <a class="boton" href="views/presupuesto.html">Calcular mi presupuesto</a>
+            </div>
+        </section>
     </main>
+
     <footer class="footer">
-        <article class="footer__media">
-            <a class="fa-brands fa-instagram" href="https://www.instagram.com/" ></a>
-            <a class="fa-brands fa-facebook-f" href="https://es-la.facebook.com/"></a>
-            <a class="fa-brands fa-whatsapp" href="https://web.whatsapp.com/"></a>
-        </article>
-        <p class="footer__company">&copy; GameWord S.A.S. Todos los derechos reservados.</p>
-        <p class="footer__address">Miguel Hernandez 13, Seseña, Toledo.</p>
+        <div class="contenedor">
+            <img class="footer__logo" src="imagenes/logo.png" alt="Logotipo de GameWord" width="70" height="70">
+            <ul class="footer__redes">
+                <li><a class="footer__red" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+                <li><a class="footer__red" href="https://web.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+            </ul>
+            <address class="footer__direccion">C/ Miguel Hernández 13, 45223 Seseña (Toledo) · Tel. +34 611 863 002</address>
+            <p class="footer__legal">&copy; <span class="anio-actual">2025</span> GameWord S.A.S. Todos los derechos reservados · <a href="views/aviso-legal.html">Aviso legal</a></p>
+        </div>
     </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/noticias.js"></script>
 </body>
+
 </html>
